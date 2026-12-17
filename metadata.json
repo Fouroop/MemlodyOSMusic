@@ -1,0 +1,6 @@
+{
+  "name": "MelodyOS Music",
+  "description": "Android Native Material You Music Player with immersive playback, equalizer, lyrics, and local library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
