@@ -15,3 +15,26 @@
 .animate-spin-slow {
   animation: spinSlow 12s linear infinite;
 }
+
+.touch-no-scrollbars,
+.touch-no-scrollbars *,
+.no-scrollbar,
+html,
+body,
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.touch-no-scrollbars::-webkit-scrollbar,
+.touch-no-scrollbars *::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar,
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
